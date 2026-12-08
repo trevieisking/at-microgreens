@@ -1,28 +1,19 @@
-# A.T Microgreens Complete Website
+# A.T. Microgreens
 
-This folder is the complete replacement website source built from the accepted A.T Microgreens visual mockups.
+A preview storefront and private operations centre. [Open the GitHub Pages storefront](https://trevieisking.github.io/at-microgreens/) or see the [launch checklist](LAUNCH_CHECKLIST.md). This is not an open online shop.
 
-## Pages
-- Home
-- Shop
-- About
-- How We Grow
-- Gallery
-- Wholesale
-- FAQ
-- Contact
-- Basket
-- Checkout (Coming Soon)
+## Public storefront
 
-## Store behaviour
-- 65 products and microgreen mixes
-- All products default to Not in Stock
-- Development stock controls can switch each product ON/OFF in the current browser
-- Search and category filtering
-- Quantity controls
-- Add/remove basket items
-- Basket persists using browser localStorage
-- Checkout is deliberately disabled
+- Home, Shop, About, How We Grow, Gallery, Wholesale, FAQ, Contact, Basket and a disabled Checkout preview.
+- Home and Shop read catalogue prices and stock from Supabase. If that read fails, the bundled catalogue is shown with all products out of stock; customers cannot toggle stock.
+- Customers can search, filter and build a basket in their own browser. A basket is not an order, reservation or payment.
+- Contact and wholesale enquiry forms are previews and do not send messages.
+
+## Private operations
+
+The operations page is separate from customer navigation. Only authorised, signed-in admins can use its stock and price controls, test orders, deliveries, inventory, history and settings. Test orders are not real orders and do not take payments. History entries can be hidden and restored without permanently deleting them.
+
+**Leave public ordering, checkout and Stripe disabled.** Trevor and Alex must both approve a separate launch before changing those locks.
 
 ## Initial retail pricing benchmark
 On 28 September 2026, the catalogue was given launch-placeholder retail prices using current UK microgreen sellers as benchmarks. Core 100g products sit mainly around £3.25–£4.95, while slower/specialist micro herbs are higher. These are competitive starting prices for presentation and basket testing, not an assertion of Alex's final approved prices.
@@ -34,8 +25,6 @@ Useful benchmarks used included:
 - Shedload of Greens: pea/sunflower £2.50 for 70g; salad mix £2.50 for 75g; specialist herbs/radishes command more per gram.
 - Fine Food Specialist: specialist micro herbs such as coriander, basil, amaranth, celery and sorrel are typically sold in much smaller premium packs, supporting higher equivalent 100g prices.
 
-## Alex approval placeholders
-The logo/brand, company story, contact details, address, delivery area, food-safety statements, sustainability claims and payment provider are intentionally not invented. Prices are researched starting points and can be changed before launch.
+## Hosting
 
-## Google Sites note
-The connected Google Drive tools cannot directly edit or publish Google Sites. The existing public site was therefore left intact. This package is the replacement source ready for a Sites-capable editor or another hosting surface.
+This repository is served via GitHub Pages. Any separate Google Sites property is outside this repo and is not edited by its deployment.
